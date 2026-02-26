@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #f6fbfb;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(31, 138, 138, 0.2), transparent 28%),
+    radial-gradient(circle at 85% 85%, rgba(57, 163, 163, 0.18), transparent 30%),
+    linear-gradient(180deg, #070a0d 0%, #0f1419 45%, #101920 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+textarea {
+  transition: all 0.2s ease;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #39a3a3;
+  outline-offset: 1px;
+}
